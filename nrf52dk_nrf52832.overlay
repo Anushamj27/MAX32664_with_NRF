@@ -1,0 +1,8 @@
+&i2c0{
+    mysensor: mysensor@55 {
+        compatible = "max32664";
+        reg = <0x55>;
+        label = "MYSENSOR";
+    };
+};
+
